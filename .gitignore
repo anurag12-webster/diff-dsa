@@ -1,0 +1,33 @@
+# Python & packaging
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.DS_Store
+
+# Model weights live on Hugging Face (edwixx/diff-dsa-diffusiongemma-26b-a4b)
+checkpoints/
+
+# Local drafts and intermediate render artifacts
+TWITTER_THREAD.md
+MODEL_CARD.md
+tmp_*/
+figures/fig1_*.png
+figures/fig2_*.png
+figures/fig3_*.png
+figures/fig_hero_*.png
+figures/demo_live_*
+figures/demo_still_*
+figures/demo_minimal_still.png
+results/benchmark_results.json
+results/demo_trace.json
+scripts/02_train_indexers.py
+scripts/03_benchmark_diff_dsa.py
+scripts/05_test_jumpcast_moe.py
+scripts/08_generate_charts.py
+scripts/09_live_demo_capture.py
+scripts/10_render_video_and_hero.py
+scripts/11_render_minimal_terminal.py
+scripts/12_render_minimal_release_assets.py

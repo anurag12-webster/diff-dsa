@@ -1,0 +1,28 @@
+[project]
+name = "diff-dsa"
+version = "0.1.0"
+description = "Amortized GQA Lightning Page Indexers (Diff-DSA) and Training-Free MoE Forecasting (JumpCast) for Diffusion LLMs"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.5.0",
+    "transformers>=5.11.0",
+    "diffusers>=0.34.0",
+    "accelerate>=1.2.0",
+    "safetensors>=0.4.5",
+    "huggingface-hub>=0.25.0",
+    "datasets>=3.0.0",
+    "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+bnb = ["bitsandbytes>=0.45.0"]
+
+[project.urls]
+Homepage = "https://github.com/anurag12-webster/diff-dsa"
+Weights = "https://huggingface.co/edwixx/diff-dsa-diffusiongemma-26b-a4b"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

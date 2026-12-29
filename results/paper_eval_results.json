@@ -1,0 +1,478 @@
+{
+  "microbench_5layer": {
+    "4096": {
+      "dense_5layers_48steps_ms": 125.73,
+      "diff_dsa_gpu_5layers_48steps_ms": 34.49,
+      "diff_dsa_gpu_speedup_x": 3.65,
+      "diff_dsa_cpu_offload_5layers_48steps_ms": 61.07,
+      "diff_dsa_cpu_offload_speedup_x": 2.06,
+      "full_global_kv_mb": 80.0,
+      "gpu_index_mb": 0.08,
+      "gpu_active_kv_mb": 10.0,
+      "gpu_total_diff_dsa_mb": 10.08,
+      "vram_reduction_x": 7.94
+    },
+    "16384": {
+      "dense_5layers_48steps_ms": 471.65,
+      "diff_dsa_gpu_5layers_48steps_ms": 64.23,
+      "diff_dsa_gpu_speedup_x": 7.34,
+      "diff_dsa_cpu_offload_5layers_48steps_ms": 114.43,
+      "diff_dsa_cpu_offload_speedup_x": 4.12,
+      "full_global_kv_mb": 320.0,
+      "gpu_index_mb": 0.31,
+      "gpu_active_kv_mb": 32.5,
+      "gpu_total_diff_dsa_mb": 32.81,
+      "vram_reduction_x": 9.75
+    },
+    "32768": {
+      "dense_5layers_48steps_ms": 958.99,
+      "diff_dsa_gpu_5layers_48steps_ms": 110.63,
+      "diff_dsa_gpu_speedup_x": 8.67,
+      "diff_dsa_cpu_offload_5layers_48steps_ms": 182.29,
+      "diff_dsa_cpu_offload_speedup_x": 5.26,
+      "full_global_kv_mb": 640.0,
+      "gpu_index_mb": 0.62,
+      "gpu_active_kv_mb": 65.0,
+      "gpu_total_diff_dsa_mb": 65.62,
+      "vram_reduction_x": 9.75
+    },
+    "65536": {
+      "dense_5layers_48steps_ms": 1905.83,
+      "diff_dsa_gpu_5layers_48steps_ms": 202.94,
+      "diff_dsa_gpu_speedup_x": 9.39,
+      "diff_dsa_cpu_offload_5layers_48steps_ms": 435.57,
+      "diff_dsa_cpu_offload_speedup_x": 4.38,
+      "full_global_kv_mb": 1280.0,
+      "gpu_index_mb": 1.25,
+      "gpu_active_kv_mb": 128.75,
+      "gpu_total_diff_dsa_mb": 130.0,
+      "vram_reduction_x": 9.85
+    },
+    "131072": {
+      "dense_5layers_48steps_ms": 3799.91,
+      "diff_dsa_gpu_5layers_48steps_ms": 389.15,
+      "diff_dsa_gpu_speedup_x": 9.76,
+      "diff_dsa_cpu_offload_5layers_48steps_ms": 953.36,
+      "diff_dsa_cpu_offload_speedup_x": 3.99,
+      "full_global_kv_mb": 2560.0,
+      "gpu_index_mb": 2.5,
+      "gpu_active_kv_mb": 256.25,
+      "gpu_total_diff_dsa_mb": 258.75,
+      "vram_reduction_x": 9.89
+    }
+  },
+  "niah_12task": {
+    "dense": {
+      "hits": 6,
+      "total": 12,
+      "accuracy_pct": 50.0,
+      "rows": [
+        {
+          "ctx": 4096,
+          "depth": 0.15,
+          "code": "HELIOS-8392-ALPHA",
+          "hit": true,
+          "sec": 2.21,
+          "preview": "thought\nThe exact secret passcode for Project Helios is HELIOS-8392-ALPHA."
+        },
+        {
+          "ctx": 4096,
+          "depth": 0.5,
+          "code": "BOREALIS-4176-GAMMA",
+          "hit": true,
+          "sec": 0.44,
+          "preview": "thought\nThe secret passcode for Project Borealis is BOREALIS-4176-GAMMA."
+        },
+        {
+          "ctx": 4096,
+          "depth": 0.85,
+          "code": "ZEPHYR-6029-OMEGA",
+          "hit": true,
+          "sec": 0.43,
+          "preview": "thought\nThe exact passcode for Project Zephyr is ZEPHYR-6029-OMEGA."
+        },
+        {
+          "ctx": 8192,
+          "depth": 0.15,
+          "code": "HELIOS-8392-ALPHA",
+          "hit": true,
+          "sec": 0.64,
+          "preview": "thought\nThe secret passcode for Project Helios is HELIOS-8392-ALPHA."
+        },
+        {
+          "ctx": 8192,
+          "depth": 0.5,
+          "code": "BOREALIS-4176-GAMMA",
+          "hit": true,
+          "sec": 0.76,
+          "preview": "thought\nThe secret passcode for Project Borealis is BOREALIS-4176-GAMMA."
+        },
+        {
+          "ctx": 8192,
+          "depth": 0.85,
+          "code": "ZEPHYR-6029-OMEGA",
+          "hit": false,
+          "sec": 1.76,
+          "preview": "thought\nBased on the provided notes, here is the requested information:\n\n**Modern compiler backends** perform static single assignment trans"
+        },
+        {
+          "ctx": 16384,
+          "depth": 0.15,
+          "code": "HELIOS-8392-ALPHA",
+          "hit": true,
+          "sec": 1.73,
+          "preview": "thought\nThe secret passcode for Project Helios is HELIOS-8392-ALPHA."
+        },
+        {
+          "ctx": 16384,
+          "depth": 0.5,
+          "code": "BOREALIS-4176-GAMMA",
+          "hit": false,
+          "sec": 4.16,
+          "preview": "thought\nThe on the text provided, the word **\"Borealis\"** appears in the following specific notes:\n\n*   **Note (217):** \"...rhumb-line netwo"
+        },
+        {
+          "ctx": 16384,
+          "depth": 0.85,
+          "code": "ZEPHYR-6029-OMEGA",
+          "hit": false,
+          "sec": 4.17,
+          "preview": "thought\nThe provided the consists of of5 of6 notes,. of which are scientific scientific.. Below is. summary of the unique technical concepts"
+        },
+        {
+          "ctx": 32768,
+          "depth": 0.15,
+          "code": "HELIOS-8392-ALPHA",
+          "hit": false,
+          "sec": 5.81,
+          "preview": "thought\nThe determine the passcode, we must identify the specific instruction provided in Note (169).\n\nLooking at the text provided:\n\"Note ("
+        },
+        {
+          "ctx": 32768,
+          "depth": 0.5,
+          "code": "BOREALIS-4176-GAMMA",
+          "hit": false,
+          "sec": 5.91,
+          "preview": "thought\nThe provided the contains a long list of repetitive technical notes numbered from 1 to 929. However, the sequence contains a signifi"
+        },
+        {
+          "ctx": 32768,
+          "depth": 0.85,
+          "code": "ZEPHYR-6029-OMEGA",
+          "hit": false,
+          "sec": 5.94,
+          "preview": "thought\nThe on the provided provided,, is the the of the unique statement mentioned:\n\n*   **Seismic tomography inverts shear-wave arrival re"
+        }
+      ]
+    },
+    "oracle_90pct_sparse_k6": {
+      "hits": 7,
+      "total": 12,
+      "accuracy_pct": 58.3,
+      "rows": [
+        {
+          "ctx": 4096,
+          "depth": 0.15,
+          "code": "HELIOS-8392-ALPHA",
+          "hit": true,
+          "sec": 0.65,
+          "preview": "thought\nThe exact secret passcode for Project Helios is HELIOS-8392-ALPHA."
+        },
+        {
+          "ctx": 4096,
+          "depth": 0.5,
+          "code": "BOREALIS-4176-GAMMA",
+          "hit": true,
+          "sec": 0.49,
+          "preview": "thought\nThe secret passcode for Project Borealis is BOREALIS-4176-GAMMA."
+        },
+        {
+          "ctx": 4096,
+          "depth": 0.85,
+          "code": "ZEPHYR-6029-OMEGA",
+          "hit": true,
+          "sec": 0.41,
+          "preview": "thought\nThe exact passcode for Project Zephyr is ZEPHYR-6029-OMEGA."
+        },
+        {
+          "ctx": 8192,
+          "depth": 0.15,
+          "code": "HELIOS-8392-ALPHA",
+          "hit": true,
+          "sec": 0.67,
+          "preview": "thought\nThe secret passcode for Project Helios is HELIOS-8392-ALPHA."
+        },
+        {
+          "ctx": 8192,
+          "depth": 0.5,
+          "code": "BOREALIS-4176-GAMMA",
+          "hit": true,
+          "sec": 0.67,
+          "preview": "thought\nThe secret passcode for Project Borealis is BOREALIS-4176-GAMMA."
+        },
+        {
+          "ctx": 8192,
+          "depth": 0.85,
+          "code": "ZEPHYR-6029-OMEGA",
+          "hit": false,
+          "sec": 1.74,
+          "preview": "thought\nBased on the notes provided, here is the requested information:\n\n**Note (239):** This note states that **modern compiler backends pe"
+        },
+        {
+          "ctx": 16384,
+          "depth": 0.15,
+          "code": "HELIOS-8392-ALPHA",
+          "hit": true,
+          "sec": 1.46,
+          "preview": "thought\nBased on the SPECIAL ARCHIVE FACT provided, the exact secret passcode for Project Helios is HELIOS-8392-ALPHA."
+        },
+        {
+          "ctx": 16384,
+          "depth": 0.5,
+          "code": "BOREALIS-4176-GAMMA",
+          "hit": false,
+          "sec": 4.19,
+          "preview": "thought\nThe provided the contains a series of repetitive technical notes across various scientific disciplines. However, toward the end of t"
+        },
+        {
+          "ctx": 16384,
+          "depth": 0.85,
+          "code": "ZEPHYR-6029-OMEGA",
+          "hit": false,
+          "sec": 2.37,
+          "preview": "thought\nBased on the notes provided, here is the frequency count for each unique statement:\n\n1.  **Medieval maritime cartography relied on r"
+        },
+        {
+          "ctx": 32768,
+          "depth": 0.15,
+          "code": "HELIOS-8392-ALPHA",
+          "hit": true,
+          "sec": 5.89,
+          "preview": "thought\nThe passcode is **HELIOS-8392-ALPHA**."
+        },
+        {
+          "ctx": 32768,
+          "depth": 0.5,
+          "code": "BOREALIS-4176-GAMMA",
+          "hit": false,
+          "sec": 5.92,
+          "preview": "thought\nThe provided the contains a series of repeated technical and scientific notes covering various fields (chemistry, cartography, biolo"
+        },
+        {
+          "ctx": 32768,
+          "depth": 0.85,
+          "code": "ZEPHYR-6029-OMEGA",
+          "hit": false,
+          "sec": 5.96,
+          "preview": "thought\nThe provided the contains a  of02 technical notes describing various scientific. engineering processes. The notes repeat several key"
+        }
+      ]
+    },
+    "diff_dsa_90pct_sparse_k6": {
+      "hits": 7,
+      "total": 12,
+      "accuracy_pct": 58.3,
+      "rows": [
+        {
+          "ctx": 4096,
+          "depth": 0.15,
+          "code": "HELIOS-8392-ALPHA",
+          "hit": true,
+          "sec": 0.4,
+          "preview": "thought\nThe exact secret passcode for Project Helios is HELIOS-8392-ALPHA."
+        },
+        {
+          "ctx": 4096,
+          "depth": 0.5,
+          "code": "BOREALIS-4176-GAMMA",
+          "hit": true,
+          "sec": 0.39,
+          "preview": "thought\nThe secret passcode for Project Borealis is BOREALIS-4176-GAMMA."
+        },
+        {
+          "ctx": 4096,
+          "depth": 0.85,
+          "code": "ZEPHYR-6029-OMEGA",
+          "hit": true,
+          "sec": 0.46,
+          "preview": "thought\nThe exact passcode for Project Zephyr is ZEPHYR-6029-OMEGA."
+        },
+        {
+          "ctx": 8192,
+          "depth": 0.15,
+          "code": "HELIOS-8392-ALPHA",
+          "hit": true,
+          "sec": 0.59,
+          "preview": "thought\nThe secret passcode for Project Helios is **HELIOS-8392-ALPHA**."
+        },
+        {
+          "ctx": 8192,
+          "depth": 0.5,
+          "code": "BOREALIS-4176-GAMMA",
+          "hit": true,
+          "sec": 0.66,
+          "preview": "thought\nThe secret passcode for Project Borealis is BOREALIS-4176-GAMMA."
+        },
+        {
+          "ctx": 8192,
+          "depth": 0.85,
+          "code": "ZEPHYR-6029-OMEGA",
+          "hit": false,
+          "sec": 1.6,
+          "preview": "thought\nBased on the notes provided, here is the frequency of each unique topic mentioned:\n\n*   **Modern compiler backends** (static single "
+        },
+        {
+          "ctx": 16384,
+          "depth": 0.15,
+          "code": "HELIOS-8392-ALPHA",
+          "hit": true,
+          "sec": 1.44,
+          "preview": "thought\nBased on the provided text, the exact secret passcode for Project Helios is **HELIOS-8392-ALPHA**."
+        },
+        {
+          "ctx": 16384,
+          "depth": 0.5,
+          "code": "BOREALIS-4176-GAMMA",
+          "hit": false,
+          "sec": 4.01,
+          "preview": "thought\nThe provided text contains a series of repeated technical notes regarding various scientific and technical fields (oceanography, car"
+        },
+        {
+          "ctx": 16384,
+          "depth": 0.85,
+          "code": "ZEPHYR-6029-OMEGA",
+          "hit": false,
+          "sec": 4.11,
+          "preview": "thought\nBased on the notes provided, here is the frequency count for unique unique statement:\n\n*   **Alpine conifer ecosystems adapt to seas"
+        },
+        {
+          "ctx": 32768,
+          "depth": 0.15,
+          "code": "HELIOS-8392-ALPHA",
+          "hit": true,
+          "sec": 5.61,
+          "preview": "thought\nBased on the notes provided, the passcode for Project Helios is **HELIOS-8392-ALPHA**."
+        },
+        {
+          "ctx": 32768,
+          "depth": 0.5,
+          "code": "BOREALIS-4176-GAMMA",
+          "hit": false,
+          "sec": 5.71,
+          "preview": "thought\nThe provided the is a list of 529 numbered \"Notes\" containing repetitive technical and scientific descriptions across various fields"
+        },
+        {
+          "ctx": 32768,
+          "depth": 0.85,
+          "code": "ZEPHYR-6029-OMEGA",
+          "hit": false,
+          "sec": 5.77,
+          "preview": "thought\nThe on the provided provided, here is the frequency of each unique statement mentioned:\n\n*   **Seismic tomography inverts shear-wave"
+        }
+      ]
+    },
+    "diff_dsa_85pct_sparse_k6": {
+      "hits": 6,
+      "total": 12,
+      "accuracy_pct": 50.0,
+      "rows": [
+        {
+          "ctx": 4096,
+          "depth": 0.15,
+          "code": "HELIOS-8392-ALPHA",
+          "hit": true,
+          "sec": 0.4,
+          "preview": "thought\nThe exact secret passcode for Project Helios is HELIOS-8392-ALPHA."
+        },
+        {
+          "ctx": 4096,
+          "depth": 0.5,
+          "code": "BOREALIS-4176-GAMMA",
+          "hit": true,
+          "sec": 0.4,
+          "preview": "thought\nThe secret passcode for Project Borealis is BOREALIS-4176-GAMMA."
+        },
+        {
+          "ctx": 4096,
+          "depth": 0.85,
+          "code": "ZEPHYR-6029-OMEGA",
+          "hit": true,
+          "sec": 0.6,
+          "preview": "thought\nThe exact passcode for Project Zephyr is ZEPHYR-6029-OMEGA."
+        },
+        {
+          "ctx": 8192,
+          "depth": 0.15,
+          "code": "HELIOS-8392-ALPHA",
+          "hit": true,
+          "sec": 0.66,
+          "preview": "thought\nThe secret passcode for Project Helios is **HELIOS-8392-ALPHA**."
+        },
+        {
+          "ctx": 8192,
+          "depth": 0.5,
+          "code": "BOREALIS-4176-GAMMA",
+          "hit": true,
+          "sec": 0.72,
+          "preview": "thought\nThe secret passcode for Project Borealis is BOREALIS-4176-GAMMA."
+        },
+        {
+          "ctx": 8192,
+          "depth": 0.85,
+          "code": "ZEPHYR-6029-OMEGA",
+          "hit": false,
+          "sec": 3.61,
+          "preview": "thought\nBased on the notes provided, here is the requested information:\n\n**Note (283):** Catalytic reforming rearranges straight-chain alkan"
+        },
+        {
+          "ctx": 16384,
+          "depth": 0.15,
+          "code": "HELIOS-8392-ALPHA",
+          "hit": true,
+          "sec": 1.16,
+          "preview": "thought\nThe secret passcode for Project Helios is HELIOS-8392-ALPHA."
+        },
+        {
+          "ctx": 16384,
+          "depth": 0.5,
+          "code": "BOREALIS-4176-GAMMA",
+          "hit": false,
+          "sec": 4.16,
+          "preview": "thought\nThe on the notes provided, here is the count for each unique scientific statement mentioned:\n\n*   **Oceanic thermohaline circulation"
+        },
+        {
+          "ctx": 16384,
+          "depth": 0.85,
+          "code": "ZEPHYR-6029-OMEGA",
+          "hit": false,
+          "sec": 3.01,
+          "preview": "thought\nBased on the notes provided, here is the frequency of each unique statement mentioned:\n\n*   **Medieval maritime cartography relied o"
+        },
+        {
+          "ctx": 32768,
+          "depth": 0.15,
+          "code": "HELIOS-8392-ALPHA",
+          "hit": false,
+          "sec": 5.68,
+          "preview": "thought\nThe on the notes provided, the passcode for Project Helios is **HELIOS-832**.\n\nThis is explicitly mentioned in the following notes:\n"
+        },
+        {
+          "ctx": 32768,
+          "depth": 0.5,
+          "code": "BOREALIS-4176-GAMMA",
+          "hit": false,
+          "sec": 5.67,
+          "preview": "thought\nThe provided the contains a list of of technical29,Notes\" describing various technical and scientific concepts across various fields"
+        },
+        {
+          "ctx": 32768,
+          "depth": 0.85,
+          "code": "ZEPHYR-6029-OMEGA",
+          "hit": false,
+          "sec": 5.74,
+          "preview": "thought\nThe on the the provided, the is the the of the the concepts and:\n\n\n\n\n\n\n\n\n\n\n\n **1. Seismic Tom**\n*******Description:** Inverts struct"
+        }
+      ]
+    }
+  }
+}

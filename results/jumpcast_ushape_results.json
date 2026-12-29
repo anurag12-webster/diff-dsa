@@ -1,0 +1,38 @@
+{
+  "baseline_dense_moe": {
+    "gsm8k": "17/20 (85.0%)",
+    "code_exec": "8/8 (100.0%)",
+    "total_wall_sec": 21.61,
+    "avg_steps_per_task": 7.82,
+    "moe_flops_pct": 100.0,
+    "avg_experts_of_128": 74.8,
+    "est_q4_gb_per_step": 8.51
+  },
+  "jumpcast_ushape_1to2": {
+    "gsm8k": "19/20 (95.0%)",
+    "code_exec": "7/8 (87.5%)",
+    "total_wall_sec": 26.85,
+    "avg_steps_per_task": 13.57,
+    "moe_flops_pct": 70.2,
+    "avg_experts_of_128": 52.1,
+    "est_q4_gb_per_step": 6.39
+  },
+  "jumpcast_1to1_all_layers": {
+    "gsm8k": "17/20 (85.0%)",
+    "code_exec": "7/8 (87.5%)",
+    "total_wall_sec": 18.85,
+    "avg_steps_per_task": 9.5,
+    "moe_flops_pct": 63.9,
+    "avg_experts_of_128": 47.1,
+    "est_q4_gb_per_step": 5.91
+  },
+  "jumpcast_1to2_all_layers": {
+    "gsm8k": "18/20 (90.0%)",
+    "code_exec": "6/8 (75.0%)",
+    "total_wall_sec": 22.94,
+    "avg_steps_per_task": 13.25,
+    "moe_flops_pct": 44.7,
+    "avg_experts_of_128": 33.4,
+    "est_q4_gb_per_step": 4.63
+  }
+}

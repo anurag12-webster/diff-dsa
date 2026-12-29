@@ -1,0 +1,118 @@
+{
+  "prompt_tokens": 17362,
+  "needle": "HELIOS-8392-ALPHA",
+  "base": {
+    "mode": "dense",
+    "jumpcast": false,
+    "total_sec": 1.564,
+    "num_steps": 7,
+    "final_text": "thought\nThe secret passcode for Project Helios is HELIOS-8392-ALPHA.",
+    "avg_experts_overall": 68.6,
+    "kv_mem_report_mb": {},
+    "frames": [
+      {
+        "step": 1,
+        "elapsed_s": 0.001,
+        "avg_experts": 54.6,
+        "canvas": "<|channel>thoughtandolo<channel|> \u0432\u043d\u0443\u0442\u0440\u0435\u043d\u043d\u0438\u0445\u0915\u094d\u091finstell\u0eb2\u0ea7 Bologna \u0b9a\u0bbf\u0bb2\u0bc8\u0baf\u0bbf\u0ba9\u0bcd Getter \u0645\u0646\u0647\u0645 Eller\u06af\u0627\u0647\u06cc\u7136 \u043c\u0430\u0433\u043d\u0438\u2588 ecz \u10d0\u10e6\u10db\u10d0\u10e1\u10e0\u10e3\u10da\u10d4\u10d1\u10d4\u10da\u10d8 Shed\u0441\u043e\u0432\u0443 DESC\u80fd\u4e0d\u80fd\u0d15\u0d4d\u0d15\u0d3e\u0d23\u0d4d \u0915\u093f\u0930\u0923\u094b\u0902 personagens bluntly \u0938\u093f\u0902\u092a\u0932 \u062a\u06be\u06d2\u06d4 \u043f\u0435\u0440\u0438\u043e\u0434\u0430IEnumerable Congress WabBDF si"
+      },
+      {
+        "step": 2,
+        "elapsed_s": 0.084,
+        "avg_experts": 72.6,
+        "canvas": "<|channel>thought\n<channel|>The secret passcode for Project Helios is HELurous\u0938\u094d\u0924\u093e\u09358392- screws\u2588 \u092e\u0939\u092e"
+      },
+      {
+        "step": 3,
+        "elapsed_s": 0.168,
+        "avg_experts": 73.7,
+        "canvas": "<|channel>thought\n<channel|>The secret passcode for Project Helios is HELIOS-8392-ALPHA.\u0190"
+      },
+      {
+        "step": 4,
+        "elapsed_s": 0.248,
+        "avg_experts": 70.3,
+        "canvas": "<|channel>thought\n<channel|>The secret passcode for Project Helios is HELIOS-8392-ALPHA. KGB"
+      },
+      {
+        "step": 5,
+        "elapsed_s": 0.331,
+        "avg_experts": 70.0,
+        "canvas": "<|channel>thought\n<channel|>The secret passcode for Project Helios is HELIOS-8392-ALPHA. raj"
+      },
+      {
+        "step": 6,
+        "elapsed_s": 0.414,
+        "avg_experts": 69.6,
+        "canvas": "<|channel>thought\n<channel|>The secret passcode for Project Helios is HELIOS-8392-ALPHA. dao"
+      },
+      {
+        "step": 7,
+        "elapsed_s": 0.496,
+        "avg_experts": 69.6,
+        "canvas": "<|channel>thought\n<channel|>The secret passcode for Project Helios is HELIOS-8392-ALPHA.iare"
+      }
+    ],
+    "needle_hit": true
+  },
+  "ours": {
+    "mode": "diff_dsa_cpu_offload",
+    "jumpcast": true,
+    "total_sec": 1.855,
+    "num_steps": 7,
+    "final_text": "thought\nThe secret passcode for Project Helios is HELIOS-8392-ALPHA.",
+    "avg_experts_overall": 49.7,
+    "kv_mem_report_mb": {
+      "full_global_kv_mb": 340.0,
+      "gpu_index_mb": 0.33,
+      "gpu_active_kv_mb": 35.0,
+      "gpu_total_diff_dsa_mb": 35.33,
+      "vram_reduction_x": 9.62
+    },
+    "frames": [
+      {
+        "step": 1,
+        "elapsed_s": 0.001,
+        "avg_experts": 57.9,
+        "canvas": "<|channel>thought\n<channel|> Turnbull plent Geb\u00e4ude\u278b excepci\u00f3n stato\u8ff5\u0401\u4e0d\u59a8itec Prot\u0433\u043e\u0440\u0430\u0441\u0442\u0432\u0443\u044e\u0449\u0438\u0445multip Chevrolethuy~/READY ou Contemporaryumber\u0641\u0636uci\u00f3n Collect\u30aa\u30afsent vinho trow misc d\u00fcrfenintercept B\u00f6l zakon\u2588\u5c71\u4f62 chromatograph"
+      },
+      {
+        "step": 2,
+        "elapsed_s": 0.075,
+        "avg_experts": 72.1,
+        "canvas": "<|channel>thought\n<channel|>The secret PCs for Project Helios Hornets \u09aa\u09cd\u09b0\u09b8\u09bf\u09a6\u09cd\u09a7\u05e6\u05d9 stationary\u59cb\u307e\u308a\u81ea\u52d5\u8eca \u0e19\u0e2d\u0e01\u0e08\u0e32\u0e01Leary \u0915\u093f\u0932\u094b\u092e\u0940\u091f\u0930\u043f\u0440\u0430\u0432\u043b\u044fotor \u09a7\u09cd\u09acoule"
+      },
+      {
+        "step": 3,
+        "elapsed_s": 0.151,
+        "avg_experts": 73.8,
+        "canvas": "<|channel>thought\n<channel|>The secret passcode for Project Helios is Trustees\u03b9\u03ba\u03cc\u03c2 vedno shortness reproductive\u8840\u7ba1...!eigen Gest Lockhart businessosaurus"
+      },
+      {
+        "step": 4,
+        "elapsed_s": 0.192,
+        "avg_experts": 0.0,
+        "canvas": "<|channel>thought\n<channel|>The secret passcode for Project Helios is HELERK Focus \u0627\u0644\u0645\u0637 ligeuw\u306e\u30b9orar \u06c1\u0644 rieinsch doubts"
+      },
+      {
+        "step": 5,
+        "elapsed_s": 0.266,
+        "avg_experts": 72.8,
+        "canvas": "<|channel>thought\n<channel|>The secret passcode for Project Helios is HELIOS- elongate\u7a7f JSONObject shortly\u092c\u094b\u0932 purchaser\u09b9\u09be\u09b8 tools"
+      },
+      {
+        "step": 6,
+        "elapsed_s": 0.304,
+        "avg_experts": 0.0,
+        "canvas": "<|channel>thought\n<channel|>The secret passcode for Project Helios is HELIOS- waiver39\u2588- terminating.mDatas"
+      },
+      {
+        "step": 7,
+        "elapsed_s": 0.392,
+        "avg_experts": 71.3,
+        "canvas": "<|channel>thought\n<channel|>The secret passcode for Project Helios is HELIOS-8392-ALPHA. \u0cb8\u0c82\u0ca4"
+      }
+    ],
+    "needle_hit": true
+  }
+}

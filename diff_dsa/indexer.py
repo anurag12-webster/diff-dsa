@@ -210,6 +210,7 @@ class DiffDSABank(nn.Module):
     def save_pretrained(self, out_dir: str | Path) -> None:
         out = Path(out_dir)
         out.mkdir(parents=True, exist_ok=True)
+        self.config.save(out / "config.json")
         self.config.save(out / "diff_dsa_config.json")
         save_file(self.state_dict(), str(out / "diff_dsa_indexers.safetensors"))
 
@@ -220,7 +221,8 @@ class DiffDSABank(nn.Module):
             from huggingface_hub import snapshot_download
 
             d = Path(snapshot_download(repo_id=str(model_dir_or_repo)))
-        cfg = DiffDSAConfig.load(d / "diff_dsa_config.json")
+        cfg_path = d / "config.json" if (d / "config.json").exists() else d / "diff_dsa_config.json"
+        cfg = DiffDSAConfig.load(cfg_path)
         bank = cls(cfg)
         bf16_path = d / "diff_dsa_indexers_bf16.safetensors"
         fp32_path = d / "diff_dsa_indexers.safetensors"
